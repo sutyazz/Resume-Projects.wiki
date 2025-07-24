@@ -34,7 +34,7 @@ This repository showcases a diverse collection of engineering and computer scien
 - Enjoys building hardware prototypes and writing clean, efficient code
 - Loves photography, hiking, and exploring new places
 - Always eager to learn new skills and collaborate on innovative projects
-- Favorite programming language: Python (but also enjoys Verilog for hardware design!)
+- Favorite programming language: Python (but I think that writing in System Verilog is the coolest thing an engineer can do!)
 
 ---
 
